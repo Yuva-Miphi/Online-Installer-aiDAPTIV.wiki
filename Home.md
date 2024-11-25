@@ -28,7 +28,7 @@ The environment paths for Python packages and Phisonai2 will be configured based
 3.	Run the installer with: `./online_installer`.  
 4.	Choose an option from the menu to begin the installation.  
  
-
+![image](https://github.com/user-attachments/assets/eb48add9-b7cf-41a0-83fc-6eae2ac7dfa3)
 
 ### Troubleshooting : 
 **1. User Interrupt:** If a user interrupt occurs during execution, the installation will stop. It is recommended to restart the installation process from the beginning.  
